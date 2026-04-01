@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Space Grotesk Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-primary: #9cff93;
+  --color-on-primary: #006413;
+  --color-surface: #0e0e0e;
+  --color-surface-container: #191919;
+  --color-surface-container-low: #131313;
+  --color-surface-container-high: #1f1f1f;
+  --color-surface-container-highest: #262626;
+  --color-outline: #757575;
+  --color-outline-variant: #484848;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-white font-body antialiased;
+  }
+}
+
+.grain-overlay {
+  background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCPTYzIhk5nupWdmAvwMwSR8Oftcnf3Ds_hmWW_e4ljdJwDAv4K9waNTkHviNtrVGC2kohw0u_Eg1GzigaqPIwqoPvpErR6vh5VBUVNV61HuosBrwLYX9xI38GnVFg_eIAgJCD-ldG9FAfxXS-12z5IZYFAJmtR1UV_Mw42jG1c68aFg7_UHPEa-dc-qeX41mGeMpcShNfc9nEkyrZO01qDlEGsXtMJxRPKKVjo3QF0EwcA_Uf8f1qZrLv_4CuewpAlcdeTdrl31Y0);
+  opacity: 0.03;
+  pointer-events: none;
+}
+
+.noise-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: 0.03;
+  pointer-events: none;
+}
